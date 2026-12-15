@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Watch Battery (Saatin Pili) logosu: Akıllı Saat + Pil & Şimşek Simgesi -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Üst Saat Kordonu -->
+    <path
+        android:pathData="M43,24 h22 a2,2 0 0,1 2,2 v10 h-26 v-10 a2,2 0 0,1 2,-2 z"
+        android:fillColor="#334155" />
+
+    <!-- Alt Saat Kordonu -->
+    <path
+        android:pathData="M41,72 h26 v10 a2,2 0 0,1 -2,2 h-22 a2,2 0 0,1 -2,-2 v-10 z"
+        android:fillColor="#334155" />
+
+    <!-- Saat Kasası / Dış Bezel -->
+    <path
+        android:pathData="M54,32 A22,22 0 1,1 53.9,32 Z"
+        android:strokeColor="#22C55E"
+        android:strokeWidth="3.5"
+        android:fillColor="#0F172A" />
+
+    <!-- Saat Düğmesi (Crown) -->
+    <path
+        android:pathData="M76,51 v6"
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+
+    <!-- Pil Gövdesi -->
+    <path
+        android:pathData="M46,44 h16 a2,2 0 0,1 2,2 v16 a2,2 0 0,1 -2,2 h-16 a2,2 0 0,1 -2,-2 v-16 a2,2 0 0,1 2,-2 z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:fillColor="#15803D" />
+
+    <!-- Pil Artı Ucu (Terminal Cap) -->
+    <path
+        android:pathData="M51,41 h6 a1,1 0 0,1 1,1 v2 h-8 v-2 a1,1 0 0,1 1,-1 z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Pil İçi Şarj Şimşeği -->
+    <path
+        android:pathData="M55,47 L50,54 L54,54 L52,61 L58,53 L54,53 Z"
+        android:fillColor="#FACC15" />
+</vector>
